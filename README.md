@@ -1,53 +1,59 @@
-# Hi 👋, I'm Suyash Narsale
+<h1 align="center">Hi 👋, I'm Suyash Narsale</h1>
 
-## 🚀 About Me
-- 🎓 Student / Developer
-- 💻 Interested in Programming & Technology
-- 🌱 Currently learning: Web Development / DBMS / Agile
-- 📫 How to reach me: your-email@example.com
+<h3 align="center">💻 Passionate Developer | 🚀 Tech Enthusiast</h3>
 
-## 🛠️ Skills
-- Programming: C, C++, Java, Python
-- Database: MySQL
-- Tools: Git, GitHub, VS Code
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;I+love+coding+💻;Learning+new+technologies+🚀;Building+awesome+projects+🔥" />
+</p>
+
+---
+
+## 🧑‍💻 About Me
+- 🎓 Student & Developer  
+- 💡 Interested in Programming & Technology  
+- 🌱 Currently learning: Web Development, DBMS, Agile  
+- ⚡ Fun fact: I love solving coding problems  
+
+---
+
+## 🚀 Skills & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,mysql,git,github,vscode" />
+</p>
+
+---
 
 ## 📊 GitHub Stats
-![Suyash's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
 
-## 🔥 Streak Stats
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=radical)
+---
+
+## 🔥 GitHub Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight" />
+</p>
+
+---
 
 ## 🌐 Connect with Me
-- LinkedIn: https://linkedin.com/in/YOUR_PROFILE
-- GitHub: https://github.com/YOUR_USERNAME
-- # Project Title
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_PROFILE">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-## 👨‍💻 Author
-Suyash Narsale
+---
 
-## 📌 Description
-Write a short description of your project here.
+## 🎯 Visitor Count
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=blue&style=flat" />
+</p>
 
-## ⚙️ Features
-- Feature 1
-- Feature 2
-- Feature 3
+---
 
-## 🛠️ Technologies Used
-- Language: 
-- Database:
-- Tools:
-
-## ▶️ How to Run
-1. Clone the repository
-2. Open in your IDE
-3. Run the project
-
-## 📷 Screenshots
-(Add images here)
-
-## 📄 License
-This project is licensed under MIT License.
-💻 Developer | 🎓 Student  
-🚀 Passionate about coding & technology  
-🌱 Learning new skills every day
+⭐ "Code. Learn. Build. Repeat."
